@@ -14,6 +14,7 @@ Maintained by [Comms](https://comms.digital), a software and AI team. We're not 
 ## Contents
 
 - [Why this list](#why-this-list)
+- [Research and analysis](#research-and-analysis)
 - [Agencies](#agencies)
 - [Case studies](#case-studies)
 - [LinkedIn case studies](#linkedin-case-studies)
@@ -26,6 +27,14 @@ Maintained by [Comms](https://comms.digital), a software and AI team. We're not 
 Finding a good Webflow agency means scrolling directories where listings are paid for. This list is free to be in, open to anyone, and every entry links to real work.
 
 **How it was compiled:** the first 90 agencies and 367 case studies were collected in December 2026 from agency websites and [Webflow's partner directory](https://webflow.com/certified-partners/browse). Each case study links to a page the agency published itself, and performance figures belong to the agency that published them. Partner status is shown only as far as it could be confirmed. Spotted something out of date? [Open an issue](../../issues/new/choose).
+
+## Research and analysis
+
+Three guides by [Nino Erjavec](https://github.com/ninoerjavecslo) at [Comms](https://comms.digital/).
+
+- [How to read a Webflow agency case study](docs/analysis/webflow-case-studies.md) compares five projects and the evidence behind their claims.
+- [How agencies tell a project story on LinkedIn](docs/analysis/linkedin-case-studies.md) breaks down 57 posts by format and follows one project from launch to follow-up.
+- [Agency articles on Webflow, Astro and content management](docs/analysis/agency-blog-reading-list.md) pairs four articles with the publishing decisions they help you make.
 
 ## Agencies
 
