@@ -1,0 +1,11 @@
+# One entry per agency. The README table is generated from this file:
+#   npm run build
+# Keep it free of paid placements. See CONTRIBUTING.md for the inclusion rules.
+#
+# - name: Example Agency
+#   url: https://example.com
+#   country: SI
+#   specialty: SaaS, e-commerce
+#   webflow_status: Expert        # Expert | Partner | Enterprise Partner | none
+#   proof: https://example.com/work/some-webflow-case-study
+[]

@@ -1,0 +1,12 @@
+{
+  "name": "awesome-webflow-agencies",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "devDependencies": {
+    "js-yaml": "4.1.0"
+  }
+}
