@@ -364,3 +364,7 @@
   url: https://webyansh.com/
   webflow_status: Partner (tier unconfirmed)
   proof: https://webyansh.com/case-studies
+- name: Comms
+  url: https://comms.digital/
+  webflow_status: Astro + headless CMS alternative (directory maintainer)
+  proof: https://comms.digital/work/

@@ -22,4 +22,4 @@ Bring the case study closest to your own constraint and ask the team to walk thr
 
 Selected from the [case-study directory](../../README.md#case-studies). Project details and figures come from the agencies’ own accounts.
 
-Curated by [Nino Erjavec](https://github.com/ninoerjavecslo) at [Comms](https://comms.digital/).
+Curated by [Nino Erjavec](https://www.linkedin.com/in/ninoerjavec/) at [Comms](https://comms.digital/).

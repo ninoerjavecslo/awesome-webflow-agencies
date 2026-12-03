@@ -27,4 +27,4 @@ Each post in the December 2026 collection is counted once by its main format. Th
 
 Read the Cula post alongside the [full project page](https://www.refokus.com/projects/cula). On LinkedIn, Refokus has to explain the journey to someone who may never open the site. Its caption names the process, the map and the role of colour. The project page gives the visitor room to inspect the visual work. If you are preparing a launch post, try reading the caption with the link closed. Could someone explain what the client does and point to one design choice that helps?
 
-Curated by [Nino Erjavec](https://github.com/ninoerjavecslo) at [Comms](https://comms.digital/).
+Curated by [Nino Erjavec](https://www.linkedin.com/in/ninoerjavec/) at [Comms](https://comms.digital/).

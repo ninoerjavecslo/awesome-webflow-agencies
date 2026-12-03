@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Maintained by [Comms](https://comms.digital), a software and AI team. We're not a Webflow agency and aren't listed as one.
+Maintained by [Nino Erjavec](https://www.linkedin.com/in/ninoerjavec/) at [Comms](https://comms.digital/).
 
 </div>
 
@@ -19,7 +19,7 @@ Maintained by [Comms](https://comms.digital), a software and AI team. We're not 
 - [Case studies](#case-studies)
 - [LinkedIn case studies](#linkedin-case-studies)
 - [How to choose a Webflow agency](#how-to-choose-a-webflow-agency)
-- [Need software around your Webflow site?](#need-software-around-your-webflow-site)
+- [Comms and the Astro alternative](#comms-and-the-astro-alternative)
 - [Contribute](#contribute)
 
 ## Why this list
@@ -30,7 +30,7 @@ Finding a good Webflow agency means scrolling directories where listings are pai
 
 ## Research and analysis
 
-Three guides by [Nino Erjavec](https://github.com/ninoerjavecslo) at [Comms](https://comms.digital/).
+Three guides by [Nino Erjavec](https://www.linkedin.com/in/ninoerjavec/) at [Comms](https://comms.digital/).
 
 - [How to read a Webflow agency case study](docs/analysis/webflow-case-studies.md) compares five projects and the evidence behind their claims.
 - [How agencies tell a project story on LinkedIn](docs/analysis/linkedin-case-studies.md) breaks down 57 posts by format and follows one project from launch to follow-up.
@@ -38,7 +38,7 @@ Three guides by [Nino Erjavec](https://github.com/ninoerjavecslo) at [Comms](htt
 
 ## Agencies
 
-Alphabetical. [Add yours →](CONTRIBUTING.md)
+Webflow agencies are listed alphabetically. The directory also includes its maintainer, Comms, for readers considering Astro with a headless CMS. [Add a Webflow agency →](CONTRIBUTING.md)
 
 <!-- agencies:start -->
 | Agency | Webflow status | Work |
@@ -57,6 +57,7 @@ Alphabetical. [Add yours →](CONTRIBUTING.md)
 | [Broworks](https://www.broworks.net/) | Partner (tier unconfirmed) | [Portfolio](https://www.broworks.net/webflow-agency-case-studies) |
 | [BX Studio](https://www.bx.studio/) | Premium Partner | [Portfolio](https://www.bx.studio/work) |
 | [Code & Wander](https://www.codeandwander.com/) | Premium Partner | [Portfolio](https://www.codeandwander.com/work) |
+| [Comms](https://comms.digital/) | Astro + headless CMS alternative (directory maintainer) | [Portfolio](https://comms.digital/work/) |
 | [Composite Global](https://www.composite.global/) | Premium Partner | [Portfolio](https://www.composite.global/work) |
 | [Craft&Crew](https://craftandcrew.ca/) | Premium Partner | [Portfolio](https://craftandcrew.ca/work) |
 | [Creative Corner Studio](https://www.creativecorner.studio/) | Premium Partner | [Portfolio](https://www.creativecorner.studio/our-work) |
@@ -1117,9 +1118,13 @@ Posts worth reading, linked and credited, not copied. Want yours removed? [Open 
 What to ask, red flags, and what a fair scope looks like.
 → [Read the checklist](docs/choosing-an-agency.md)
 
-## Need software around your Webflow site?
+<a id="need-software-around-your-webflow-site"></a>
 
-Webflow is great for the website. When you also need ordering, customer portals, integrations with your stock or finance system, or AI automation, that's what [Comms](https://comms.digital) builds. This is our own work, shown here for transparency and not part of the agency list above:
+## Comms and the Astro alternative
+
+At [Comms](https://comms.digital/), we recommend **Astro with a headless CMS such as Sanity** when your team wants to manage content in one place and reuse it across pages, languages or sites. Editors update structured content in the CMS, and developers build the layouts and integrations in Astro. [Read the platform comparison guide](docs/analysis/agency-blog-reading-list.md)
+
+For teams already using Webflow, we also build ordering systems, customer portals and integrations. Here are a few examples of our work.
 
 <!-- comms:start -->
 - **[Bites & Beyond ordering and loyalty app](https://comms.digital/work/bites-and-beyond/)**. One ordering and loyalty system for seven food brands across 30+ locations; 1,500 users in the first week.

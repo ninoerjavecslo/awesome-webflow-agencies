@@ -15,4 +15,4 @@ Suppose an editor needs to change a customer quote that appears on a homepage, a
 
 Now change the brief. The editor needs to launch a campaign tomorrow with a layout the site has never used. Read ultraperfekt and Creative Corner with that deadline in mind. Ask each prospective agency to show which changes an editor can make alone, which need a developer and who approves the final page. A five-minute demonstration with your own example can settle a question that two comparison articles leave open.
 
-Curated by [Nino Erjavec](https://github.com/ninoerjavecslo) at [Comms](https://comms.digital/). [Back to the agency directory](../../README.md)
+Curated by [Nino Erjavec](https://www.linkedin.com/in/ninoerjavec/) at [Comms](https://comms.digital/). [Back to the agency directory](../../README.md)

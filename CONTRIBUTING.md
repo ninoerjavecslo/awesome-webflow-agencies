@@ -19,4 +19,5 @@ Case studies go in `data/case-studies.yml` and LinkedIn posts in `data/linkedin.
 Link and credit the author, and summarise in your own words. Don't paste post text. Authors can ask for removal by opening an issue.
 
 ## Disclosure
-This list is maintained by Comms, a software and AI team. Comms is not a Webflow agency and isn't listed as one. Entries are judged only by the rules above.
+
+[Nino Erjavec](https://www.linkedin.com/in/ninoerjavec/) at Comms maintains this list. The Comms entry is labelled as an Astro and headless CMS alternative. The inclusion rules above apply to Webflow agency submissions.
