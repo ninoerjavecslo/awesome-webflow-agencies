@@ -17,4 +17,4 @@ Thanks for adding to the list.
 Link and credit the author, and summarise in your own words. Don't paste post text. Authors can ask for removal by opening an issue.
 
 ## Disclosure
-This list is maintained by Comms, a Webflow agency that is also listed. Entries are judged only by the rules above.
+This list is maintained by Comms, a software and AI team. Comms is not a Webflow agency and isn't listed as one. Entries are judged only by the rules above.

@@ -7,7 +7,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Maintained by [Comms](https://commsdigital.com), a Webflow agency. We're listed below on the same terms as everyone else.
+Maintained by [Comms](https://comms.digital), a software and AI team. We're not a Webflow agency and aren't listed as one.
 
 </div>
 
@@ -31,7 +31,6 @@ Alphabetical. [Add yours →](CONTRIBUTING.md)
 | Agency | Country | Specialty | Webflow status | Proof |
 | --- | --- | --- | --- | --- |
 | [Example Agency](https://example.com) | XX | SaaS, e-commerce | Expert | [Case study](https://example.com) |
-| **[Comms](https://commsdigital.com)** | TODO | TODO | TODO | TODO |
 
 ## Case studies
 
@@ -59,4 +58,4 @@ A short checklist: what to ask, red flags, what a fair scope looks like.
 
 ## About
 
-Maintained by [Comms](https://commsdigital.com). Licensed [CC0](LICENSE): use it freely.
+Maintained by [Comms](https://comms.digital). Licensed [CC0](LICENSE): use it freely.
